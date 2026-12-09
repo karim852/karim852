@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://k0r1m.online">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Penetration+Tester+%26+Red+Teamer;Active+Directory+Attacks+%7C+CRTP;Building+my+own+offensive+tools;ISO+27001+%2F+ISMS+Consultant" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Penetration+Tester+%26+Red+Teamer;Active+Directory+Attacks+%7C+CRTP+%7C+C-ADPenX;Building+my+own+offensive+tools;ISO+27001+%2F+ISMS+Consultant" alt="Typing SVG" />
   </a>
 </p>
 
@@ -38,11 +38,14 @@ languages: [Arabic, French, English, Italian]
 | ☁️ **Kumo** | Domain recon and OSINT, with its own web vulnerability scanner | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/karim852/KUMO-Domain-Recon-Tool) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/dM-KbBU93ZM) [![Live demo](https://img.shields.io/badge/Live%20demo-00f5a0?style=flat-square&logo=googlechrome&logoColor=black)](https://tools.k0r1m.online/demo/kumo/index.html) |
 | 🥷 **Kage** | Windows DFIR triage console | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/karim852/Kage-DFIR-toolkit) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/PVJ-QQXbdfI) [![Live demo](https://img.shields.io/badge/Live%20demo-00f5a0?style=flat-square&logo=googlechrome&logoColor=black)](https://tools.k0r1m.online/demo/kage/index.html) |
 | 📹 **KAMSTRIKE** | Python framework to scan and exploit IP cameras, CCTV and NVR/DVR | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/karim852/KAMSTRIKE) |
+| 🛡️ **HardenAudit · Windows** | Read-only Windows hardening audit: HardeningKitty baseline + 118 checks, offline HTML report | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/karim852/HardenAudit-Windows) [![Demo report](https://img.shields.io/badge/Demo%20report-00f5a0?style=flat-square&logo=googlechrome&logoColor=black)](https://github.com/karim852/HardenAudit-Windows/tree/main/docs/demo) |
+| 🐧 **HardenAudit · Linux** | Read-only Linux hardening audit in POSIX sh: Lynis baseline + CIS checks, offline HTML report | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/karim852/HardenAudit-Linux) [![Demo report](https://img.shields.io/badge/Demo%20report-00f5a0?style=flat-square&logo=googlechrome&logoColor=black)](https://github.com/karim852/HardenAudit-Linux/tree/main/docs/demo) |
 
 ## 🏅 Certifications
 
 <p align="center">
   <img src="https://img.shields.io/badge/CRTP-Altered%20Security-00f5a0&labelColor=0d1117?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/C--ADPenX-The%20SecOps%20Group-00f5a0&labelColor=0d1117?style=for-the-badge" />
   <img src="https://img.shields.io/badge/eJPTv2-INE-00f5a0&labelColor=0d1117?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SC--900-Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
   <img src="https://img.shields.io/badge/Cisco-CyberOps-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
